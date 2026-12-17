@@ -1,0 +1,28 @@
+:root {
+  --bg: #fff3f6;
+  --ink: #4a3340;
+  --soft: #7d6574;
+  --pink: #ffdbe5;
+  --pink-d: #ffa3bd;
+  --butter: #ffe8a3;
+  --mint: #bfeadb;
+  --lilac: #d9ccff;
+  --peach: #ffd2b8;
+  --card: #fffdfb;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: auto; }
+body {
+  margin: 0;
+  color: var(--ink);
+  font-family: 'Nunito', system-ui, sans-serif;
+  font-weight: 600;
+  -webkit-font-smoothing: antialiased;
+  background-color: var(--bg);
+  background-image: radial-gradient(rgba(255, 163, 189, .18) 2px, transparent 2.5px);
+  background-size: 28px 28px;
+}
+h1, h2, h3 { font-family: 'Fredoka', 'Nunito', sans-serif; font-weight: 600; margin: 0; letter-spacing: .01em; }
+a { color: inherit; }
+button { font: inherit; cursor: pointer; }
+:focus-visible { outline: 3px solid var(--pink-d); outline-offset: 3px; }
